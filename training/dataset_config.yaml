@@ -1,0 +1,42 @@
+# YOLOv8 Dataset Configuration
+# Drone Obstacle Detection Dataset
+
+# Dataset paths (relative to this file)
+path: ../dataset  # Root directory
+train: train  # Train images directory
+val: test  # Validation images directory (using test as val)
+
+# Class names (10 obstacle classes)
+names:
+  0: chair
+  1: door
+  2: fence
+  3: garbage_bin
+  4: obstacle
+  5: plant
+  6: pothole
+  7: stairs
+  8: table
+  9: vehicle
+
+# Number of classes
+nc: 10
+
+# Training settings (optional, can override in training script)
+# Image size for training
+imgsz: 640
+
+# Data augmentation
+augment:
+  hsv_h: 0.015  # HSV-Hue augmentation
+  hsv_s: 0.7    # HSV-Saturation augmentation
+  hsv_v: 0.4    # HSV-Value augmentation
+  degrees: 10.0  # Rotation (+/- deg)
+  translate: 0.1 # Translation (+/- fraction)
+  scale: 0.5     # Scale (+/- gain)
+  shear: 0.0     # Shear (+/- deg)
+  perspective: 0.0  # Perspective (+/- fraction)
+  flipud: 0.0    # Flip up-down (probability)
+  fliplr: 0.5    # Flip left-right (probability)
+  mosaic: 1.0    # Mosaic augmentation (probability)
+  mixup: 0.0     # MixUp augmentation (probability)
